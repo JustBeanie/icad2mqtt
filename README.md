@@ -1,5 +1,7 @@
 # ICAD to MQTT Bridge
 
+[![cortisol: low](.github/low-cortisol.svg)](CONTRIBUTING.md#using-ai-tools)
+
 The service fetches the current CAD events document and publishes changes over
 MQTT. It emits structured incident, availability, health, and optional Home
 Assistant discovery topics, plus the raw compatibility topic.
